@@ -11,8 +11,8 @@ set(CMAKE_AUTORCC ON)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-option(BUILD_TESTS "Enable building of unit tests" ON)
-option(INSTALL_FILES "Enable installation" ON)
+option(BUILD_TESTS "Enable building of unit tests" OFF)
+option(INSTALL_FILES "Enable installation" OFF)
 
 # find Qt packages
 find_package(QT NAMES Qt6 Qt5 REQUIRED COMPONENTS Core)
